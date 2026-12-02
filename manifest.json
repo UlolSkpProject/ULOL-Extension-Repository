@@ -23,7 +23,7 @@
       "version": "1.0.9",
       "loader": "indoor3d.rb",
       "source_dir": "indoor3d",
-      "rbz_updated_at": "2026-12-02T01:50:28Z",
+      "rbz_updated_at": "2026-12-02T01:59:47Z",
       "release_note": "https://u-lo-l.notion.site/Indoor-Modeler-35fbe883973b80d1be3be90372b712ed",
       "visibility": "visible",
       "distribution": "active",
@@ -35,14 +35,14 @@
           "ruby_abi": "3.2",
           "platform": "win64",
           "download_url": "https://raw.githubusercontent.com/UlolSkpProject/ULOL-Extension-Repository/refs/heads/main/rbz/indoor3d/IndoorGML_Modeler-1.0.9-ruby32-win64.rbz",
-          "sha256": "91ae49abce13072e252801c5447c6a192aeaf59460b2349391c4a57ce2b28e66"
+          "sha256": "77e4b6c7aa89f33f5a4db6bc4251f3a626b76966c7be7033f5c7746c86b12622"
         },
         {
           "id": "ruby34-win64",
           "ruby_abi": "3.4",
           "platform": "win64",
           "download_url": "https://raw.githubusercontent.com/UlolSkpProject/ULOL-Extension-Repository/refs/heads/main/rbz/indoor3d/IndoorGML_Modeler-1.0.9-ruby34-win64.rbz",
-          "sha256": "584f2e320bd1870957e30b82f87067f5a82bcb9a53ecace18c9df451c06cd15c"
+          "sha256": "2ddbacc457ac714d8f17c5bb739b68514fc5a4ca18dd3b375eb5d0e9e0e584c7"
         }
       ]
     },
